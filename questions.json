@@ -1,0 +1,211 @@
+{
+  "heading": "G4_Fixing mistake",
+  "topics": [
+    {
+      "heading": "Fixing mistake",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which sentence correctly fixes the run-on?<br><b>Original:</b> Finny wanted to explore Taro told him to be careful.",
+    "options": [
+      { "text": "Finny wanted to explore, taro told him to be careful." },
+      { "text": "Finny wanted to explore; Taro told him to be careful." },
+      { "text": "Finny wanted to explore because Taro told him to be careful." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Identify the fragment.",
+    "options": [
+      { "text": "Before the sun rose." },
+      { "text": "The sun rose over the calm waves." },
+      { "text": "Taro stretched his flippers slowly." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Choose the correct fix for the fragment.<br><b>Fragment:</b> Swimming quickly through the reef.",
+    "options": [
+      { "text": "Swimming quickly through the reef, Taro followed Finny." },
+      { "text": "Swimming quickly through the reef and explored." },
+      { "text": "Taro swimming quickly." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Which sentence is not a run-on?",
+    "options": [
+      { "text": "Taro moved slowly Finny waited for him." },
+      { "text": "Taro moved slowly, and Finny waited for him." },
+      { "text": "Taro moved slowly Finny waited for him because he was patient." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Fix the run-on sentence.<br><b>Original:</b> The cave was dark Finny needed light.",
+    "options": [
+      { "text": "The cave was dark; Finny needed light." },
+      { "text": "The cave was dark Finny needed light." },
+      { "text": "The cave was dark, finny needed light." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "Identify the complete sentence.",
+    "options": [
+      { "text": "When Taro reached the shore." },
+      { "text": "Because the waves were calmer." },
+      { "text": "Taro reached the shore safely." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "Which sentence fixes the fragment?<br><b>Fragment:</b> Carried Finny across the strong current.",
+    "options": [
+      { "text": "Carried Finny across the strong current and rescued him." },
+      { "text": "Taro carried Finny across the strong current." },
+      { "text": "Carried Finny across the strong current during the storm." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Select the option that corrects the run-on.<br><b>Original:</b> The tide was turning the friends hurried home.",
+    "options": [
+      { "text": "The tide was turning the friends hurried home." },
+      { "text": "The tide was turning; the friends hurried home." },
+      { "text": "The tide was turning and the Friends hurried home." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Identify the fragment.",
+    "options": [
+      { "text": "Hoping to find a safe place." },
+      { "text": "Finny hoped to find a safe place." },
+      { "text": "Taro guided him carefully." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Fix the run-on.<br><b>Original:</b> The waves grew higher Finny swam behind Taro.",
+    "options": [
+      { "text": "The waves grew higher. Finny swam behind Taro." },
+      { "text": "The waves grew higher Finny swam behind Taro." },
+      { "text": "The waves grew higher because Finny swam behind Taro." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "Choose the complete sentence.",
+    "options": [
+      { "text": "Even though Finny felt afraid." },
+      { "text": "Because Finny felt afraid." },
+      { "text": "Finny felt afraid during the storm." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "Which option fixes the fragment?<br><b>Fragment:</b> After they reached the coral cave.",
+    "options": [
+      { "text": "After they reached the coral cave and rested." },
+      { "text": "After they reached the coral cave, they relaxed." },
+      { "text": "After they reached the coral cave Taro." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "Identify the correct fix for the run-on.<br><b>Original:</b> Finny glowed with excitement Taro smiled at him.",
+    "options": [
+      { "text": "Finny glowed with excitement; Taro smiled at him." },
+      { "text": "Finny glowed with excitement, Taro smiled at him." },
+      { "text": "Finny glowed with excitement although Taro smiled at him." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Choose the fragment.",
+    "options": [
+      { "text": "The gentle waves rocked them softly." },
+      { "text": "Rocked them softly as they floated." },
+      { "text": "Both friends rested for a while." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "Fix the fragment.<br><b>Fragment:</b> To warn Finny about the sharp rocks.",
+    "options": [
+      { "text": "To warn Finny about the sharp rocks, Taro shouted loudly." },
+      { "text": "To warn Finny about the sharp rocks and save him." },
+      { "text": "Taro about the sharp rocks." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "Choose the correct fix for the run-on.<br><b>Original:</b> They saw glowing fish the water shimmered brightly.",
+    "options": [
+      { "text": "Glowing fish because the water shimmered brightly." },
+      { "text": "They saw glowing fish, the water shimmered brightly." },
+      { "text": "They saw glowing fish. The water shimmered brightly." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": "Which option is a complete sentence?",
+    "options": [
+      { "text": "When the sea finally calmed." },
+      { "text": "The sea finally calmed after the storm." },
+      { "text": "Because the sea finally calmed." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "Which sentence correctly uses the word sturdy?",
+    "options": [
+      { "text": "The sturdy paper tore in one touch." },
+      { "text": "The sturdy shell protected the turtle from harm." },
+      { "text": "The sturdy wind blew gently across the sea." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "Which of the following is a synonym of \"amazing\"?",
+    "options": [
+      { "text": "Rapid" },
+      { "text": "Boulder" },
+      { "text": "Astonishing" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "Which of the following is a synonym of \"answer\"?",
+    "options": [
+      { "text": "Respond" },
+      { "text": "Imply" },
+      { "text": "Reason" }
+    ],
+    "answer": 0
+  }
+]
+
+    }
+  ]
+}
